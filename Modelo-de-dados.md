@@ -355,53 +355,24 @@ Comportamento:
 * Homepage personalizável
 
 
+## Especificações Técnicas
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Especificações Técnicas
-
-Controle de acesso
+### Controle de acesso
 
 Especificações:
-Sistema baseado em web token (JWT).
-Controle de número tentativas falhas.
-Login habilitado apenas confirmação de e-mail.
-Sessões inativas deverão expirar.
-Login deverá ser renovado em intervalos de tempos específico.
+* Sistema baseado em web token (JWT).
+* Controle de número tentativas falhas.
+* Login habilitado apenas confirmação de e-mail.
+* Sessões inativas deverão expirar.
+* Login deverá ser renovado em intervalos de tempos específico.
 
 
-Tecnologias
+### Tecnologias
 
-Python / Flask
-MVC
-
-Webservice (JSON)
-Postman, Swagger, Restful API
-
-Front-end Web 
-React
-
-MySQL
-
-
-
-
-
-Etapa 2
-Mobile -> React Native
-
-
-
+* Python / Flask
+* Webservice (JSON)
+* Postman, Swagger, Restful API 
+* React / React Native
+* MySQL
 
 
